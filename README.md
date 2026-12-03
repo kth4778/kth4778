@@ -1,6 +1,6 @@
 # Kim Taehyeon (김태현) | Backend Developer
 
-> 누적 사용자 1,100명의 교내 서비스와 AI SW마에스트로 프로젝트에서 Spring 백엔드를 개발하고 있습니다.
+> 누적 사용자 1,100명의 교내 서비스와 AI SW마에스트로 프로젝트에서 백엔드를 개발하고 있습니다.
 
 [![Tech Blog](https://img.shields.io/badge/Tech_Blog-181717?style=for-the-badge&logo=github&logoColor=white)](https://kth4778.github.io/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cnblue123429@gmail.com)
